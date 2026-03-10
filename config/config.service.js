@@ -38,5 +38,7 @@ export const ACCESS_TOKEN_EXPIRES_IN=parseInt(process.env.ACCESS_TOKEN_EXPIRES_I
 
 export const REFRESH_TOKEN_EXPIRES_IN=parseInt(process.env.REFRESH_TOKEN_EXPIRES_IN);
 
+export const AUDIENCE=process.env.AUDIENCE;
+
 export const SALT_ROUND = parseInt(process.env.SALT_ROUND ?? '10')
 console.log({SALT_ROUND});

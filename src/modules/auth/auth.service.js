@@ -1,3 +1,4 @@
+import { AUDIENCE } from "../../../config/config.service.js";
 import { providerEnum } from "../../common/enums/user.enum.js";
 import { compareHash, createLoginCredentials, generateDecryption, generateEncryption, generateHash } from "../../common/utils/index.js";
 import { userModel, findOne, createOne } from "../../DB/index.js";
@@ -46,7 +47,7 @@ export const login = async (inputs,issuer) => {
 const client = new OAuth2Client();
   const ticket = await client.verifyIdToken({
       idToken,
-      audience: "275986653248-dbpq43al8gfsngj3tflqma281vasuc2k.apps.googleusercontent.com",  
+      audience: AUDIENCE,  
   });
   const payload = ticket.getPayload();
   if(!payload?.email_verified){
